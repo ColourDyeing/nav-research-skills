@@ -40,7 +40,7 @@
 | [find-skills](find-skills/SKILL.md) | 检索、比较和安装适合任务的技能，连接 Skills CLI 与技能生态 | **Vercel** · 第三方收录 | 以收录内容为准 |
 | [nav-sciplot](nav-sciplot/SKILL.md) | 根据数据字段自动选绘轨迹、误差时序或经验分布，支持中英文论文组图、共享图例及 SVG / PDF / PNG 导出 | **ColourDyeing** · 自制 | **V2.1** · 2026-11-26 |
 | [nav-illustrations](nav-illustrations/SKILL.md) | 面向导航与工程研究的学术插画，覆盖单体场景、局部组合和全页系统示意图 | **ColourDyeing** · 自制 | **V2.0** · 2026-11-16 |
-| [nav-reader](nav-reader/SKILL.md) | 导航中英文文献精读，支持多种原文入口、单张 Markdown 精读卡、可通过调用实时更新**个人研究画像和文献阅读历史** | **ColourDyeing** · 自制 | **V1.0** · 2026-11-25 |
+| [nav-reader](nav-reader/SKILL.md) | 导航中英文文献精读，逐段英中对照、独立图表与 LaTeX 公式，可更新**个人研究画像和文献阅读历史** | **ColourDyeing** · 自制 | **V1.2** · 2026-12-02 |
 | [nav-reasearch](nav-reasearch/SKILL.md) | 围绕指定方向编排快速入门书单，按阅读顺序串起经典代表作与近期前沿论文，附原文、入选依据和精读问题 | **ColourDyeing** · 自制 | **V1.0** · 2026-11-25 |
 | [nav-error-presentation](nav-error-presentation/SKILL.md) | 将已有导航误差序列和统计结果整理为英文误差图与三线表，统一单位、图例和导出样式 | **zack2026art** · [社区贡献 PR #1](https://github.com/ColourDyeing/nav-research-skills/pull/1) | **V1.0** · 2026-11-24 |
 | [session-handoff](session-handoff/SKILL.md) | 将目标、进度、关键决策和后续任务整理为交接文档，便于继续研究工作 | **OneWave AI** · 第三方收录 | 以收录内容为准 |
